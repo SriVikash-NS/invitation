@@ -48,7 +48,7 @@ export default function App() {
       </main>
 
       <Footer />
-      <MusicPlayer />
+      <MusicPlayer autoPlay={isInvitationOpen} />
     </div>
   );
 }

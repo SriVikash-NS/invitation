@@ -3,9 +3,10 @@ import { Music, Pause } from 'lucide-react';
 import { weddingConfig } from '../config/weddingConfig';
 import './MusicPlayer.css';
 
-export default function MusicPlayer() {
+export default function MusicPlayer({ autoPlay = false }) {
   const audioRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  const hasAutoPlayed = useRef(false);
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -27,6 +28,16 @@ export default function MusicPlayer() {
       audio.removeEventListener('play', handlePlay);
     };
   }, []);
+
+  // Auto-play music when the invitation is opened (user has already clicked)
+  useEffect(() => {
+    if (autoPlay && !hasAutoPlayed.current && audioRef.current) {
+      hasAutoPlayed.current = true;
+      audioRef.current.play().catch((err) => {
+        console.warn('Auto-play blocked by browser:', err);
+      });
+    }
+  }, [autoPlay]);
 
   const toggleMusic = async () => {
     const audio = audioRef.current;
