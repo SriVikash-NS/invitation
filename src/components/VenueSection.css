@@ -1,0 +1,117 @@
+.venue-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.venue-card {
+  background: var(--color-ivory);
+  border: var(--border-gold);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.venue-card__image-wrap {
+  height: 240px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(201, 161, 74, 0.35);
+}
+
+.venue-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.venue-card:hover .venue-card__image {
+  transform: scale(1.04);
+}
+
+.venue-card__content {
+  padding: 1.75rem 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
+}
+
+.venue-card__name {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-maroon);
+  line-height: 1.15;
+}
+
+.venue-card__address {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--color-text-dark);
+  font-size: 0.95rem;
+}
+
+.venue-card__address svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--color-burgundy);
+}
+
+.venue-card__note {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  background: var(--color-cream);
+  padding: 0.7rem 0.95rem;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 161, 74, 0.28);
+}
+
+.venue-card__note svg {
+  flex-shrink: 0;
+  color: var(--color-gold-dark);
+}
+
+.venue-card__btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.venue-map {
+  min-height: 340px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: var(--border-gold);
+  box-shadow: var(--shadow-soft);
+  background: var(--color-cream);
+}
+
+.venue-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  border: 0;
+  display: block;
+}
+
+@media (min-width: 900px) {
+  .venue-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 2rem;
+  }
+
+  .venue-card__image-wrap {
+    height: 270px;
+  }
+
+  .venue-card__content {
+    padding: 2rem 2rem 2.2rem;
+  }
+}

@@ -1,0 +1,58 @@
+.footer {
+  padding: 3.75rem 0 4.5rem;
+  background: linear-gradient(170deg, #3a040f 0%, #520917 100%);
+  border-top: 1px solid rgba(201, 161, 74, 0.4);
+  color: var(--color-ivory);
+  text-align: center;
+}
+
+.footer__blessing {
+  font-family: var(--font-devanagari);
+  font-size: 0.98rem;
+  color: var(--color-gold-light);
+  margin-bottom: 0.75rem;
+}
+
+.footer__names {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  font-weight: 600;
+  color: var(--color-ivory);
+  line-height: 1.1;
+}
+
+.footer__amp {
+  font-style: italic;
+  color: var(--color-gold-light);
+  font-weight: 400;
+}
+
+.footer__date {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-pale);
+}
+
+.footer__hashtag {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--color-gold-light);
+  margin-bottom: 0.55rem;
+}
+
+.footer__love {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: rgba(253, 250, 243, 0.78);
+}
+
+.footer__heart {
+  color: var(--color-gold-light);
+}

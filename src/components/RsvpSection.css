@@ -1,0 +1,252 @@
+.rsvp-card {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.6rem 1.4rem;
+  border-radius: 26px;
+  background: var(--color-ivory);
+  border: var(--border-gold-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.rsvp-form {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.rsvp-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.rsvp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.rsvp-field label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--color-maroon);
+}
+
+.rsvp-field input[type='text'],
+.rsvp-field select,
+.rsvp-field textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 161, 74, 0.52);
+  background: #fffdf9;
+  color: var(--color-text-dark);
+  font-size: 0.95rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rsvp-field input:focus,
+.rsvp-field select:focus,
+.rsvp-field textarea:focus {
+  outline: none;
+  border-color: var(--color-maroon);
+  box-shadow: 0 0 0 3px rgba(94, 11, 26, 0.1);
+}
+
+.rsvp-field select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rsvp-radio-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+}
+
+.rsvp-radio {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.78rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 161, 74, 0.45);
+  background: #fffdf9;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-dark);
+  transition: var(--transition-smooth);
+}
+
+.rsvp-radio input {
+  accent-color: var(--color-maroon);
+}
+
+.rsvp-radio--active {
+  border-color: var(--color-maroon);
+  background: rgba(94, 11, 26, 0.06);
+  color: var(--color-maroon);
+  font-weight: 600;
+}
+
+.rsvp-error {
+  color: #9e1b2b;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.rsvp-submit {
+  align-self: center;
+  margin-top: 0.35rem;
+  width: 100%;
+  max-width: 280px;
+}
+
+/* Success state */
+.rsvp-success {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 1.5rem 0.5rem;
+}
+
+.rsvp-success__icon {
+  width: 66px;
+  height: 66px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(201, 161, 74, 0.16);
+  color: var(--color-maroon);
+  border: 1px solid var(--color-gold);
+}
+
+.rsvp-success__title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--color-maroon);
+}
+
+.rsvp-success__guest {
+  margin-top: 0.65rem;
+  font-size: 1rem;
+  color: var(--color-text-dark);
+}
+
+.rsvp-success__text {
+  margin: 0.6rem auto 1.4rem;
+  max-width: 480px;
+  font-size: 0.94rem;
+  color: var(--color-text-muted);
+}
+
+.rsvp-success__quote {
+  margin: 0 auto 1.5rem;
+  max-width: 460px;
+  padding: 0.85rem 1.2rem;
+  border-left: 3px solid var(--color-gold);
+  background: var(--color-cream);
+  border-radius: 0 12px 12px 0;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.rsvp-success__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+/* WhatsApp Share Card */
+.whatsapp-box {
+  max-width: 720px;
+  margin: 2.25rem auto 0;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: linear-gradient(145deg, var(--color-maroon-deep), var(--color-maroon));
+  border: 1px solid rgba(228, 199, 123, 0.5);
+  color: var(--color-ivory);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.whatsapp-box__info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.whatsapp-box__icon {
+  flex-shrink: 0;
+  color: var(--color-gold-light);
+}
+
+.whatsapp-box__info h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-gold-pale);
+}
+
+.whatsapp-box__info p {
+  font-size: 0.88rem;
+  color: rgba(253, 250, 243, 0.82);
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.55rem;
+  border-radius: 999px;
+  border: 1px solid rgba(228, 199, 123, 0.7);
+  background: linear-gradient(135deg, #1b7c46, #259c58);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  width: 100%;
+}
+
+.whatsapp-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+@media (min-width: 680px) {
+  .rsvp-card {
+    padding: 3.2rem 3rem;
+  }
+
+  .rsvp-row {
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: start;
+  }
+
+  .whatsapp-box {
+    flex-direction: row;
+    align-items: center;
+    padding: 1.75rem 2.2rem;
+  }
+
+  .whatsapp-btn {
+    width: auto;
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,45 @@
+:root {
+  /* Primary Royal Palette */
+  --color-maroon-deep: #460713;
+  --color-maroon: #5e0b1a;
+  --color-burgundy: #7a1328;
+  --color-burgundy-soft: #96223a;
+
+  /* Antique Gold Spectrum */
+  --color-gold: #c9a14a;
+  --color-gold-light: #e4c77b;
+  --color-gold-pale: #f3e4bc;
+  --color-gold-dark: #9c7625;
+
+  /* Ivory & Warm Cream Surfaces */
+  --color-ivory: #fdfaf3;
+  --color-cream: #f7efe0;
+  --color-cream-warm: #efe2ca;
+  --color-parchment: #faf4e8;
+
+  /* Typography Colors */
+  --color-text-dark: #2c1317;
+  --color-text-muted: #624147;
+  --color-text-light: #fdfaf3;
+  --color-text-gold: #dfc073;
+
+  /* Borders & Shadows */
+  --border-gold: 1px solid rgba(201, 161, 74, 0.42);
+  --border-gold-strong: 1px solid rgba(201, 161, 74, 0.72);
+  --shadow-soft: 0 12px 35px rgba(70, 7, 19, 0.08);
+  --shadow-card: 0 18px 48px rgba(70, 7, 19, 0.12);
+  --shadow-royal: 0 24px 60px rgba(36, 3, 9, 0.35);
+
+  /* Typography Families */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-devanagari: 'Noto Serif Devanagari', Georgia, serif;
+
+  /* Layout & Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-arch: 999px 999px 20px 20px;
+  --max-width: 1140px;
+  --transition-smooth: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
